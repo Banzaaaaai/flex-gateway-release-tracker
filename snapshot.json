@@ -48,7 +48,7 @@
         "id": "W-24409155"
       },
       {
-        "description": "These vulnerabilities detected by scanners are now fixed:",
+        "description": "These vulnerabilities detected by scanners are now fixed: CVE-2026-61674",
         "id": "W-23425257, W-24470081"
       }
     ],
