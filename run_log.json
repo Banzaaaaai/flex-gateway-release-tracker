@@ -2038,5 +2038,15 @@
     "stale_alert": true,
     "duration_s": 1.0,
     "error": ""
+  },
+  {
+    "timestamp": "2026-12-15T08:36:26+00:00",
+    "status": "success",
+    "new_releases": 5,
+    "total_tracked": 53,
+    "email_sent": true,
+    "stale_alert": false,
+    "duration_s": 1.5,
+    "error": ""
   }
 ]

@@ -1,4 +1,55 @@
 {
+  "1.15.1": {
+    "version": "1.15.1",
+    "url": "https://docs.mulesoft.com/release-notes/flex-gateway/flex-gateway-release-notes#1-15-1",
+    "date": "December 11, 2026",
+    "summary": "MuleSoft announces the release of Omni Gateway 1.15.1.",
+    "whats_new": [
+      "The JWT Validation policy now supports SPIFFE JWT-SVID authentication. For more information, see Validating SPIFFE JWT-SVIDs .",
+      "The Tracing policy now supports typed labels. Use the optional Value type field to set the type of a label’s span attribute to String, Integer, Double, or Boolean.",
+      "If you don’t configure sampling for an API, the Tracing policy now uses the global sampling configuration."
+    ],
+    "fixed_issues": [
+      {
+        "description": "When multiple deployment versions arrive while the Control node is unavailable, the latest version now reports its final status (success or failed) to Anypoint Platform.",
+        "id": "W-24680696"
+      },
+      {
+        "description": "When you change the Redis shared storage settings in a Configuration resource ( Local Mode , Connected Mode ), Omni Gateway now closes its previous Redis connections instead of leaving them open.",
+        "id": "W-24818188"
+      },
+      {
+        "description": "Policies now respect the Global connection buffer limit that you set in Runtime Manager. Previously, policies used only the FLEX_DOWNSTREAM_CONNECTION_BUFFER_LIMIT_BYTES environment variable or the 1 MB default, so requests and responses larger than 1 MB could fail even after you raised the limit in Runtime Manager. For more information, see Configure Global and Routing Settings in Runtime Manager .",
+        "id": "W-24858696"
+      },
+      {
+        "description": "A Selector PolicyBinding that includes nested DataWeave configuration now applies to every API instance instead of only the first.",
+        "id": "W-24874974"
+      },
+      {
+        "description": "When one section of the connected-mode configuration is invalid, Omni Gateway now applies the valid sections.",
+        "id": "W-25025575"
+      },
+      {
+        "description": "Fluent Bit outputs no longer duplicate monitoring records after a failed delivery is retried.",
+        "id": "W-22969914"
+      },
+      {
+        "description": "Fluent Bit reloads no longer cause metering, system resource usage, or custom metrics data to be lost or duplicated.",
+        "id": "W-25221683"
+      },
+      {
+        "description": "These vulnerabilities detected by scanners are now fixed: CVE-2026-100290 CVE-2026-107493 CVE-2026-107494 CVE-2026-107496 CVE-2026-115819 CVE-2026-120666 CVE-2026-121482 CVE-2026-121757 CVE-2026-121758 CVE-2026-124024 CVE-2026-124709 CVE-2026-124851 CVE-2026-126765 CVE-2026-136270 CVE-2026-18374 CVE-2026-19499 CVE-2026-19542 CVE-2026-35190 CVE-2026-5435 CVE-2026-6238 CVE-2026-6368 CVE-2026-6791 CVE-2026-77117 CVE-2026-80489 CVE-2026-84243 CVE-2026-84785 CVE-2026-84786 CVE-2026-8674 CVE-2026-86805 CVE-2026-88822 CVE-2026-88823 CVE-2026-89092 CVE-2026-95691 CVE-2026-95692 CVE-2026-95818 CVE-2026-97399 GHSA-q7gw-24fr-5p69 GO-2026-6975",
+        "id": "CVE-2026-100290CVE-2026-107493CVE-2026-107494CVE-2026-107496CVE-2026-115819CVE-2026-120666CVE-2026-121482CVE-2026-121757CVE-2026-121758CVE-2026-124024CVE-2026-124709CVE-2026-124851CVE-2026-126765CVE-2026-136270CVE-2026-18374CVE-2026-19499CVE-2026-19542CVE-2026-35190CVE-2026-5435"
+      },
+      {
+        "description": "CVE-2026-100290 CVE-2026-107493 CVE-2026-107494 CVE-2026-107496 CVE-2026-115819 CVE-2026-120666 CVE-2026-121482 CVE-2026-121757 CVE-2026-121758 CVE-2026-124024 CVE-2026-124709 CVE-2026-124851 CVE-2026-126765 CVE-2026-136270 CVE-2026-18374 CVE-2026-19499 CVE-2026-19542 CVE-2026-35190 CVE-2026-5435",
+        "id": "CVE-2026-6238CVE-2026-6368CVE-2026-6791CVE-2026-77117CVE-2026-80489CVE-2026-84243CVE-2026-84785CVE-2026-84786CVE-2026-8674CVE-2026-86805CVE-2026-88822CVE-2026-88823CVE-2026-89092CVE-2026-95691CVE-2026-95692CVE-2026-95818CVE-2026-97399GHSA-q7gw-24fr-5p69GO-2026-6975"
+      }
+    ],
+    "full_text_snippet": "December 11, 2026\nMuleSoft announces the release of Omni Gateway 1.15.1.\nWhat’s New\nThe JWT Validation policy now supports SPIFFE JWT-SVID authentication. For more information, see\nValidating SPIFFE JWT-SVIDs\n.\nThe Tracing policy now supports typed labels. Use the optional\nValue type\nfield to set the type of a label’s span attribute to String, Integer, Double, or Boolean.\nIf you don’t configure sa",
+    "detected_at": "2026-12-15T08:36:25+00:00"
+  },
   "1.15.0": {
     "version": "1.15.0",
     "url": "https://docs.mulesoft.com/release-notes/flex-gateway/flex-gateway-release-notes#1-15-0",
@@ -54,6 +105,53 @@
     ],
     "full_text_snippet": "November 19, 2026\nMuleSoft announces the release of Omni Gateway 1.15.0.\nWhat’s New\nEnvoy is now upgraded to version 1.40.0.\nFluent Bit is now upgraded to version 5.1.3.\nOmni Gateway and the Schema Validation policy now support OpenAPI Specification (OAS) 3.1 and 3.2 for REST API instances.\nSee\nSchema Validation Policy\n.\nOmni Gateway now supports Red Hat Enterprise Linux (RHEL) 10.\nSee\nRed Hat Ent",
     "detected_at": "2026-11-21T16:15:51+00:00"
+  },
+  "1.14.6": {
+    "version": "1.14.6",
+    "url": "https://docs.mulesoft.com/release-notes/flex-gateway/flex-gateway-release-notes#1-14-6",
+    "date": "December 11, 2026",
+    "summary": "MuleSoft announces the release of Omni Gateway 1.14.6.",
+    "whats_new": [],
+    "fixed_issues": [
+      {
+        "description": "When multiple deployment versions arrive while the Control node is unavailable, the latest version now reports its final status (success or failed) to Anypoint Platform.",
+        "id": "W-24680696"
+      },
+      {
+        "description": "When you change the Redis shared storage settings in a Configuration resource ( Local Mode , Connected Mode ), Omni Gateway now closes its previous Redis connections instead of leaving them open.",
+        "id": "W-24818188"
+      },
+      {
+        "description": "The Schema Validation policy no longer fails to apply when an OAS 3.0 specification includes null in the enum of a nullable integer , number , or boolean schema.",
+        "id": "W-24409155"
+      },
+      {
+        "description": "A Selector PolicyBinding that includes nested DataWeave configuration now applies to every API instance instead of only the first.",
+        "id": "W-24874974"
+      },
+      {
+        "description": "When one section of the connected-mode configuration is invalid, Omni Gateway now applies the valid sections.",
+        "id": "W-25025575"
+      },
+      {
+        "description": "Fluent Bit outputs no longer duplicate monitoring records after a failed delivery is retried.",
+        "id": "W-22969914"
+      },
+      {
+        "description": "Fluent Bit reloads no longer cause metering, system resource usage, or custom metrics data to be lost or duplicated.",
+        "id": "W-25221683"
+      },
+      {
+        "description": "These vulnerabilities detected by scanners are now fixed: CVE-2026-100290 CVE-2026-107493 CVE-2026-107494 CVE-2026-107496 CVE-2026-115819 CVE-2026-120666 CVE-2026-121482 CVE-2026-121757 CVE-2026-121758 CVE-2026-124024 CVE-2026-124709 CVE-2026-124851 CVE-2026-126765 CVE-2026-136270 CVE-2026-18374 CVE-2026-19499 CVE-2026-19542 CVE-2026-35190 CVE-2026-5435 CVE-2026-6238 CVE-2026-6368 CVE-2026-6791 CVE-2026-77117 CVE-2026-80489 CVE-2026-84243 CVE-2026-84785 CVE-2026-84786 CVE-2026-8674 CVE-2026-86805 CVE-2026-88822 CVE-2026-88823 CVE-2026-89092 CVE-2026-95691 CVE-2026-95692 CVE-2026-95818 CVE-2026-97399 GHSA-q7gw-24fr-5p69 GO-2026-6975",
+        "id": "CVE-2026-100290CVE-2026-107493CVE-2026-107494CVE-2026-107496CVE-2026-115819CVE-2026-120666CVE-2026-121482CVE-2026-121757CVE-2026-121758CVE-2026-124024CVE-2026-124709CVE-2026-124851CVE-2026-126765CVE-2026-136270CVE-2026-18374CVE-2026-19499CVE-2026-19542CVE-2026-35190CVE-2026-5435"
+      },
+      {
+        "description": "CVE-2026-100290 CVE-2026-107493 CVE-2026-107494 CVE-2026-107496 CVE-2026-115819 CVE-2026-120666 CVE-2026-121482 CVE-2026-121757 CVE-2026-121758 CVE-2026-124024 CVE-2026-124709 CVE-2026-124851 CVE-2026-126765 CVE-2026-136270 CVE-2026-18374 CVE-2026-19499 CVE-2026-19542 CVE-2026-35190 CVE-2026-5435",
+        "id": "CVE-2026-6238CVE-2026-6368CVE-2026-6791CVE-2026-77117CVE-2026-80489CVE-2026-84243CVE-2026-84785CVE-2026-84786CVE-2026-8674CVE-2026-86805CVE-2026-88822CVE-2026-88823CVE-2026-89092CVE-2026-95691CVE-2026-95692CVE-2026-95818CVE-2026-97399GHSA-q7gw-24fr-5p69GO-2026-6975"
+      }
+    ],
+    "full_text_snippet": "December 11, 2026\nMuleSoft announces the release of Omni Gateway 1.14.6.\nFixed Issues\nIssue Resolution\nID\nWhen multiple deployment versions arrive while the Control node is unavailable, the latest version now reports its final status (success or failed) to Anypoint Platform.\nW-24680696\nWhen you change the Redis shared storage settings in a\nConfiguration\nresource (\nLocal Mode\n,\nConnected Mode\n), Om",
+    "detected_at": "2026-12-15T08:36:25+00:00"
   },
   "1.14.5": {
     "version": "1.14.5",
@@ -336,6 +434,59 @@
     ],
     "full_text_snippet": "September 2, 2026\nMuleSoft announces the release of Omni Gateway 1.14.0.\nWhat’s New\nThe JavaScript Scripting policy is added to run a user-supplied JavaScript module that can inspect and modify requests and responses directly from the gateway.\nSee\nJavaScript Scripting Policy\n.\nThe GraphQL Access Control policy is added to authorize incoming GraphQL requests by evaluating Cedar-based access-control",
     "detected_at": "2026-09-05T11:18:52+00:00"
+  },
+  "1.13.10": {
+    "version": "1.13.10",
+    "url": "https://docs.mulesoft.com/release-notes/flex-gateway/flex-gateway-release-notes#1-13-10",
+    "date": "December 11, 2026",
+    "summary": "MuleSoft announces the release of Omni Gateway 1.13.10.",
+    "whats_new": [
+      "The Message Logging and Outbound Message Logging policies now support data masking. Before a message is written to the log, the policy can mask built-in personally identifiable information (PII) types (Email, US SSN, Credit Card, and Phone Number) and values that match custom regular expressions."
+    ],
+    "fixed_issues": [
+      {
+        "description": "When multiple deployment versions arrive while the Control node is unavailable, the latest version now reports its final status (success or failed) to Anypoint Platform.",
+        "id": "W-24680696"
+      },
+      {
+        "description": "When you change the Redis shared storage settings in a Configuration resource ( Local Mode , Connected Mode ), Omni Gateway now closes its previous Redis connections instead of leaving them open.",
+        "id": "W-24818188"
+      },
+      {
+        "description": "The Schema Validation policy no longer fails to apply when an OAS 3.0 specification includes null in the enum of a nullable integer , number , or boolean schema.",
+        "id": "W-24409155"
+      },
+      {
+        "description": "When custom-claim validation is enabled, the JWT Validation policy no longer requires you to set nonMandatoryCustomClaims .",
+        "id": "W-24532054"
+      },
+      {
+        "description": "A Selector PolicyBinding that includes nested DataWeave configuration now applies to every API instance instead of only the first.",
+        "id": "W-24874974"
+      },
+      {
+        "description": "When one section of the connected-mode configuration is invalid, Omni Gateway now applies the valid sections.",
+        "id": "W-25025575"
+      },
+      {
+        "description": "Fluent Bit outputs no longer duplicate monitoring records after a failed delivery is retried.",
+        "id": "W-22969914"
+      },
+      {
+        "description": "Fluent Bit reloads no longer cause metering or system resource usage metrics data to be lost.",
+        "id": "W-25221683"
+      },
+      {
+        "description": "These vulnerabilities detected by scanners are now fixed: CVE-2026-100290 CVE-2026-107493 CVE-2026-107494 CVE-2026-107496 CVE-2026-115819 CVE-2026-120666 CVE-2026-121482 CVE-2026-121757 CVE-2026-121758 CVE-2026-124024 CVE-2026-124709 CVE-2026-124851 CVE-2026-126765 CVE-2026-136270 CVE-2026-18374 CVE-2026-19499 CVE-2026-19542 CVE-2026-35190 CVE-2026-5435 CVE-2026-6238 CVE-2026-6368 CVE-2026-6791 CVE-2026-77117 CVE-2026-80489 CVE-2026-84243 CVE-2026-84785 CVE-2026-84786 CVE-2026-8674 CVE-2026-86805 CVE-2026-88822 CVE-2026-88823 CVE-2026-89092 CVE-2026-95691 CVE-2026-95692 CVE-2026-95818 CVE-2026-97399 GHSA-q7gw-24fr-5p69 GHSA-vf52-ppm4-c35w GO-2026-6975",
+        "id": "CVE-2026-100290CVE-2026-107493CVE-2026-107494CVE-2026-107496CVE-2026-115819CVE-2026-120666CVE-2026-121482CVE-2026-121757CVE-2026-121758CVE-2026-124024CVE-2026-124709CVE-2026-124851CVE-2026-126765CVE-2026-136270CVE-2026-18374CVE-2026-19499CVE-2026-19542CVE-2026-35190CVE-2026-5435CVE-2026-6238"
+      },
+      {
+        "description": "CVE-2026-100290 CVE-2026-107493 CVE-2026-107494 CVE-2026-107496 CVE-2026-115819 CVE-2026-120666 CVE-2026-121482 CVE-2026-121757 CVE-2026-121758 CVE-2026-124024 CVE-2026-124709 CVE-2026-124851 CVE-2026-126765 CVE-2026-136270 CVE-2026-18374 CVE-2026-19499 CVE-2026-19542 CVE-2026-35190 CVE-2026-5435 CVE-2026-6238",
+        "id": "CVE-2026-6368CVE-2026-6791CVE-2026-77117CVE-2026-80489CVE-2026-84243CVE-2026-84785CVE-2026-84786CVE-2026-8674CVE-2026-86805CVE-2026-88822CVE-2026-88823CVE-2026-89092CVE-2026-95691CVE-2026-95692CVE-2026-95818CVE-2026-97399GHSA-q7gw-24fr-5p69GHSA-vf52-ppm4-c35wGO-2026-6975"
+      }
+    ],
+    "full_text_snippet": "December 11, 2026\nMuleSoft announces the release of Omni Gateway 1.13.10.\nWhat’s New\nThe Message Logging and Outbound Message Logging policies now support data masking. Before a message is written to the log, the policy can mask built-in personally identifiable information (PII) types (Email, US SSN, Credit Card, and Phone Number) and values that match custom regular expressions.\nFixed Issues\nIssu",
+    "detected_at": "2026-12-15T08:36:25+00:00"
   },
   "1.13.9": {
     "version": "1.13.9",
@@ -810,6 +961,55 @@
     ],
     "full_text_snippet": "May 11, 2026\nMuleSoft announces the release of Omni Gateway 1.13.0.\nWhat’s New\nFlex Gateway is now named to Omni Gateway.\nCurrently, this is a non-breaking change and only cosmetically affects the UI and documentation. This change shouldn’t affect CI/CD pipelines. There are no changes to these areas:\nAnypoint Platform CLI\nAnypoint Platform APIs\nLogging\nEnvironment variables\nDocumentation URL links",
     "detected_at": "2026-05-18T17:20:03+00:00"
+  },
+  "1.12.14": {
+    "version": "1.12.14",
+    "url": "https://docs.mulesoft.com/release-notes/flex-gateway/flex-gateway-release-notes#1-12-14",
+    "date": "December 11, 2026",
+    "summary": "MuleSoft announces the release of Omni Gateway 1.12.14.",
+    "whats_new": [
+      "The Message Logging and Outbound Message Logging policies now support data masking. Before a message is written to the log, the policy can mask built-in personally identifiable information (PII) types (Email, US SSN, Credit Card, and Phone Number) and values that match custom regular expressions."
+    ],
+    "fixed_issues": [
+      {
+        "description": "When multiple deployment versions arrive while the Control node is unavailable, the latest version now reports its final status (success or failed) to Anypoint Platform.",
+        "id": "W-24680696"
+      },
+      {
+        "description": "When you change the Redis shared storage settings in a Configuration resource ( Local Mode , Connected Mode ), Omni Gateway now closes its previous Redis connections instead of leaving them open.",
+        "id": "W-24818188"
+      },
+      {
+        "description": "The Schema Validation policy no longer fails to apply when an OAS 3.0 specification includes null in the enum of a nullable integer , number , or boolean schema.",
+        "id": "W-24409155"
+      },
+      {
+        "description": "A Selector PolicyBinding that includes nested DataWeave configuration now applies to every API instance instead of only the first.",
+        "id": "W-24874974"
+      },
+      {
+        "description": "When one section of the connected-mode configuration is invalid, Omni Gateway now applies the valid sections.",
+        "id": "W-25025575"
+      },
+      {
+        "description": "Fluent Bit outputs no longer duplicate monitoring records after a failed delivery is retried.",
+        "id": "W-22969914"
+      },
+      {
+        "description": "Fluent Bit reloads no longer cause metering or system resource usage metrics data to be lost.",
+        "id": "W-25221683"
+      },
+      {
+        "description": "These vulnerabilities detected by scanners are now fixed: CVE-2026-100290 CVE-2026-107493 CVE-2026-107494 CVE-2026-107496 CVE-2026-115819 CVE-2026-120666 CVE-2026-121482 CVE-2026-121757 CVE-2026-121758 CVE-2026-124024 CVE-2026-124709 CVE-2026-124851 CVE-2026-126765 CVE-2026-136270 CVE-2026-18374 CVE-2026-19499 CVE-2026-19542 CVE-2026-35190 CVE-2026-5435 CVE-2026-6238 CVE-2026-6368 CVE-2026-6791 CVE-2026-77117 CVE-2026-80489 CVE-2026-84243 CVE-2026-84785 CVE-2026-84786 CVE-2026-8674 CVE-2026-86805 CVE-2026-88822 CVE-2026-88823 CVE-2026-89092 CVE-2026-95691 CVE-2026-95692 CVE-2026-95818 CVE-2026-97399 GHSA-q7gw-24fr-5p69 GHSA-vf52-ppm4-c35w GO-2026-6975",
+        "id": "CVE-2026-100290CVE-2026-107493CVE-2026-107494CVE-2026-107496CVE-2026-115819CVE-2026-120666CVE-2026-121482CVE-2026-121757CVE-2026-121758CVE-2026-124024CVE-2026-124709CVE-2026-124851CVE-2026-126765CVE-2026-136270CVE-2026-18374CVE-2026-19499CVE-2026-19542CVE-2026-35190CVE-2026-5435CVE-2026-6238"
+      },
+      {
+        "description": "CVE-2026-100290 CVE-2026-107493 CVE-2026-107494 CVE-2026-107496 CVE-2026-115819 CVE-2026-120666 CVE-2026-121482 CVE-2026-121757 CVE-2026-121758 CVE-2026-124024 CVE-2026-124709 CVE-2026-124851 CVE-2026-126765 CVE-2026-136270 CVE-2026-18374 CVE-2026-19499 CVE-2026-19542 CVE-2026-35190 CVE-2026-5435 CVE-2026-6238",
+        "id": "CVE-2026-6368CVE-2026-6791CVE-2026-77117CVE-2026-80489CVE-2026-84243CVE-2026-84785CVE-2026-84786CVE-2026-8674CVE-2026-86805CVE-2026-88822CVE-2026-88823CVE-2026-89092CVE-2026-95691CVE-2026-95692CVE-2026-95818CVE-2026-97399GHSA-q7gw-24fr-5p69GHSA-vf52-ppm4-c35wGO-2026-6975"
+      }
+    ],
+    "full_text_snippet": "December 11, 2026\nMuleSoft announces the release of Omni Gateway 1.12.14.\nWhat’s New\nThe Message Logging and Outbound Message Logging policies now support data masking. Before a message is written to the log, the policy can mask built-in personally identifiable information (PII) types (Email, US SSN, Credit Card, and Phone Number) and values that match custom regular expressions.\nFixed Issues\nIssu",
+    "detected_at": "2026-12-15T08:36:25+00:00"
   },
   "1.12.13": {
     "version": "1.12.13",
@@ -1316,6 +1516,49 @@
     ],
     "full_text_snippet": "February 25, 2026\nMuleSoft announces the release of Anypoint Flex Gateway 1.12.0.\nWhat’s New\nManaged Flex Gateway now supports Runtime Fabric deployments.\nSee\nDeploying Managed Flex Gateway on Runtime Fabric\n.\nExtra Large Managed Flex Gateway is now available for production purposes with higher throughput and more process demanding policies.\nTo learn more about the performance metrics for Extra La",
     "detected_at": "2026-05-18T17:20:03+00:00"
+  },
+  "1.9.21": {
+    "version": "1.9.21",
+    "url": "https://docs.mulesoft.com/release-notes/flex-gateway/flex-gateway-release-notes#1-9-21",
+    "date": "December 11, 2026",
+    "summary": "MuleSoft announces the release of Omni Gateway 1.9.21.",
+    "whats_new": [],
+    "fixed_issues": [
+      {
+        "description": "When multiple deployment versions arrive while the Control node is unavailable, the latest version now reports its final status (success or failed) to Anypoint Platform.",
+        "id": "W-24680696"
+      },
+      {
+        "description": "The Schema Validation policy no longer fails to apply when an OAS 3.0 specification includes null in the enum of a nullable integer , number , or boolean schema.",
+        "id": "W-24409155"
+      },
+      {
+        "description": "A Selector PolicyBinding that includes nested DataWeave configuration now applies to every API instance instead of only the first.",
+        "id": "W-24874974"
+      },
+      {
+        "description": "When one section of the connected-mode configuration is invalid, Omni Gateway now applies the valid sections.",
+        "id": "W-25025575"
+      },
+      {
+        "description": "Fluent Bit outputs no longer duplicate monitoring records after a failed delivery is retried.",
+        "id": "W-22969914"
+      },
+      {
+        "description": "Fluent Bit reloads no longer cause metering or system resource usage metrics data to be lost.",
+        "id": "W-25221683"
+      },
+      {
+        "description": "These vulnerabilities detected by scanners are now fixed: CVE-2026-115819 CVE-2026-121758 CVE-2026-126765 CVE-2026-136270 GHSA-q7gw-24fr-5p69 GO-2026-6975",
+        "id": "CVE-2026-115819CVE-2026-121758CVE-2026-126765"
+      },
+      {
+        "description": "CVE-2026-115819 CVE-2026-121758 CVE-2026-126765",
+        "id": "CVE-2026-136270GHSA-q7gw-24fr-5p69GO-2026-6975"
+      }
+    ],
+    "full_text_snippet": "December 11, 2026\nMuleSoft announces the release of Omni Gateway 1.9.21.\nFixed Issues\nIssue Resolution\nID\nWhen multiple deployment versions arrive while the Control node is unavailable, the latest version now reports its final status (success or failed) to Anypoint Platform.\nW-24680696\nThe Schema Validation policy no longer fails to apply when an OAS 3.0 specification includes\nnull\nin the\nenum\nof ",
+    "detected_at": "2026-12-15T08:36:25+00:00"
   },
   "1.9.20": {
     "version": "1.9.20",
